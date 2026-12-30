@@ -10,6 +10,5 @@ A lightweight workout log for iOS built with SwiftUI and SwiftData.
 
 ## Running
 
-The repository contains the source files only. To run the app, create a new iOS App project in
-Xcode (SwiftUI, SwiftData storage), replace the generated files with the `App` and `Features`
-folders and `Resources/Assets.xcassets`, and run it on a simulator or device. Requires iOS 18 or later.
+Open `GymTracker.xcodeproj` in Xcode 26 or later and run it on a simulator or device (iOS 18+).
+Select your own team under *Signing & Capabilities* to run on a physical device.
