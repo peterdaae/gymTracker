@@ -14,5 +14,6 @@ struct ExerciseTrackerApp: App {
         WindowGroup {
             ContentView()
         }
+        .modelContainer(for: WorkoutSession.self)
     }
 }
